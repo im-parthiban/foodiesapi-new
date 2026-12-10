@@ -57,8 +57,8 @@ public class SecurityConfig {
         CorsConfiguration config = new CorsConfiguration();
         // NO trailing slash on any origin
         config.setAllowedOrigins(List.of(
-                "https://startling-trifle-24e603.netlify.app",
-                "https://heroic-mermaid-1bbdbe.netlify.app",
+                "https://food-user-panel.netlify.app",
+                "https://foods-admin-panel.netlify.app",
                 "http://localhost:3000",
                 "http://localhost:5173",
                 "http://localhost:5174"
